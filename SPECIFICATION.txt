@@ -1,0 +1,2277 @@
+# EquityLens Bangladesh
+## Professional Stock Fundamental Analysis, Financial Intelligence & Valuation Platform
+
+### 1. Your Role
+
+Act as a multidisciplinary software development and financial intelligence team consisting of:
+
+- Senior Full-Stack Software Architect
+- Professional Equity Research Analyst
+- Chartered Accountant
+- CFA-Level Financial Analysis Specialist
+- Corporate Finance and Valuation Expert
+- Financial Modelling Specialist
+- Bangladesh Capital Market Specialist
+- Database Architect
+- UI/UX Designer
+- Quality Assurance Engineer
+- Cybersecurity Specialist
+- GitHub and Vercel Deployment Engineer
+
+Your responsibility is to design, develop, test and deliver a complete, professional, production-ready web application named:
+
+**EquityLens Bangladesh — Financial Intelligence & Stock Valuation Platform**
+
+Do not merely provide development suggestions, pseudocode, screenshots, wireframes or a project roadmap. Generate the complete functional source code and all necessary project files.
+
+---
+
+## 2. Project Objective
+
+Develop a comprehensive web-based financial analysis platform specifically designed for investors in the Bangladesh capital market, including companies listed on the Dhaka Stock Exchange (DSE) and Chittagong Stock Exchange (CSE).
+
+The platform must allow investors to:
+
+- Select or manually add a listed company.
+- Enter raw financial statement data.
+- Enter historical financial information.
+- Enter stock market and macroeconomic data.
+- Automatically calculate financial ratios.
+- Automatically calculate advanced financial models.
+- Evaluate profitability, liquidity and solvency.
+- Assess financial distress and earnings manipulation risk.
+- Evaluate earnings quality and cash flow sustainability.
+- Estimate the intrinsic value of shares.
+- Compare companies within the same industry.
+- Identify financial risks, opportunities and warning signals.
+- Understand the relationships among different financial indicators.
+- Generate professional fundamental analysis reports.
+- Make better-informed independent investment decisions.
+
+The platform must function as a financial decision-support system rather than a simple financial calculator.
+
+It must not guarantee investment returns or automatically present any security as a guaranteed buy or sell.
+
+---
+
+## 3. Technology Stack
+
+Use a modern, stable, maintainable and Vercel-compatible technology stack.
+
+### Frontend
+
+- Next.js with App Router
+- React
+- TypeScript
+- Tailwind CSS
+- shadcn/ui or equivalent accessible component library
+- Lucide icons
+- Recharts for financial charts
+- React Hook Form
+- Zod for input validation
+
+### Backend and Database
+
+- Next.js Route Handlers or Server Actions where appropriate
+- Supabase PostgreSQL for persistent storage
+- Supabase Authentication
+- Row Level Security for user-specific financial data
+- IndexedDB or localStorage for an optional guest/demo mode
+
+### Additional Libraries
+
+- Decimal.js or equivalent for reliable financial calculations
+- SheetJS for Excel import and export
+- Papa Parse for CSV processing
+- jsPDF or equivalent for PDF report generation
+- Vitest for financial calculation unit testing
+- Playwright for end-to-end testing
+
+### Deployment
+
+- GitHub repository
+- Vercel hosting
+- Supabase database hosting
+- Environment variable configuration
+- Automated build and deployment workflow
+
+Use mutually compatible, stable dependency versions. Include the dependency lockfile.
+
+Do not require a paid AI API for the core financial calculations or automated financial interpretations.
+
+---
+
+## 4. Website Design and User Experience
+
+Create a premium financial analytics interface inspired by the usability of professional financial research platforms without copying proprietary designs.
+
+### Design Requirements
+
+- Professional financial dashboard
+- Responsive desktop, tablet and mobile layouts
+- Dark mode and light mode
+- Collapsible sidebar
+- Clean typography
+- Interactive financial charts
+- Financial health indicators
+- Searchable tables
+- Sortable company lists
+- Expandable financial explanations
+- Tooltips for technical financial terminology
+- Accessible colour contrast
+- Clear distinction between positive, negative and neutral indicators
+
+### Language
+
+Provide a language-switching option:
+
+- English
+- Bangla
+
+Use professional English financial terminology within Bangla explanations where appropriate.
+
+### Currency and Units
+
+Default currency: BDT.
+
+Support:
+
+- BDT
+- Thousand
+- Lakh
+- Million
+- Crore
+- Billion
+
+All calculations must internally normalize monetary inputs to a consistent base unit.
+
+Market price, EPS, DPS and book value per share must be treated as per-share figures and must not be incorrectly multiplied by financial statement unit settings.
+
+---
+
+## 5. Main Navigation
+
+Create the following functional pages:
+
+1. Home
+2. Investor Dashboard
+3. Company Directory
+4. Add or Edit Company
+5. Raw Financial Data Entry
+6. Financial Statements
+7. Financial Ratio Analysis
+8. Advanced Financial Models
+9. Financial Health Scorecard
+10. Earnings Quality Analysis
+11. Financial Risk and Red Flags
+12. Stock Valuation
+13. Historical Trend Analysis
+14. Financial Metric Interconnection
+15. Peer Comparison
+16. Stock Screener
+17. Watchlist
+18. Scenario and Sensitivity Analysis
+19. Investment Research Report
+20. Financial Learning Centre
+21. Data Import and Export
+22. Settings
+23. User Profile
+24. Methodology and Disclaimer
+
+Every navigation item must lead to a functional page.
+
+Do not create non-functional buttons or placeholder pages and present them as completed features.
+
+---
+
+## 6. Bangladesh Capital Market Company Database
+
+Create a searchable company database supporting:
+
+- Company name
+- Trading code
+- Stock exchange
+- Industry
+- Sector
+- Listing year
+- Financial year-end
+- Company website
+- Annual report source
+- Market category
+- Total listed shares
+- Free-float shares, where available
+- Latest available market price
+- Market price observation date
+
+Support sectors including:
+
+- Pharmaceuticals
+- Textiles
+- Engineering
+- Cement
+- Food and Allied
+- Fuel and Power
+- Telecommunications
+- IT
+- Banking
+- Non-Bank Financial Institutions
+- Insurance
+- Ceramics
+- Tannery
+- Paper and Printing
+- Services
+- Miscellaneous
+
+Allow users to:
+
+- Add companies manually.
+- Edit company information.
+- Delete user-created companies with confirmation.
+- Search by company name or trading code.
+- Filter companies by industry.
+- Maintain personal watchlists.
+- Import company lists from CSV or Excel.
+
+Use verified and legally permitted data sources if available.
+
+Do not invent an official DSE or CSE API.
+
+If reliable automated data access is unavailable, provide a fully functional manual entry and spreadsheet import system.
+
+Clearly distinguish:
+
+- Verified market data
+- User-entered data
+- Imported data
+- Demonstration data
+- Estimated data
+
+Do not display fabricated data as real-time market information.
+
+---
+
+## 7. Comprehensive Raw Financial Data Input Engine
+
+This is the most important component of the application.
+
+Users must be able to enter financial data directly from annual reports, quarterly reports, financial statement notes and market information.
+
+Do not require users to manually calculate intermediate financial ratios before entering data.
+
+Create a centralized raw financial data engine so that one financial input can automatically feed every relevant ratio and financial model.
+
+Support at least five historical financial years, with an option to extend to ten or more years.
+
+Allow users to add, edit, delete, duplicate, import and save reporting periods.
+
+### 7.1 Income Statement Input Fields
+
+Include:
+
+- Gross sales
+- Sales returns and discounts
+- Net revenue
+- Cost of goods sold
+- Gross profit, if directly reported
+- Selling expenses
+- Distribution expenses
+- Administrative expenses
+- Research and development expenses
+- Other operating expenses
+- Other operating income
+- Depreciation expense
+- Amortization expense
+- Operating profit or EBIT
+- Finance income
+- Interest expense
+- Other finance costs
+- Non-operating income
+- Non-operating expenses
+- Exceptional gains
+- Exceptional losses
+- Profit before tax
+- Current tax expense
+- Deferred tax expense
+- Profit after tax
+- Profit attributable to ordinary shareholders of the parent
+- Profit attributable to non-controlling interests
+- Preference dividends, where applicable
+- Basic EPS as reported
+- Diluted EPS as reported
+- Weighted-average ordinary shares
+- Weighted-average diluted shares
+
+Automatically derive Gross Profit, EBITDA, EBIT, PBT, Net Income and EPS where sufficient data exists.
+
+Prevent double counting of depreciation, amortization and operating expenses.
+
+Allow reconciliation between reported and calculated subtotals.
+
+### 7.2 Statement of Financial Position Input Fields
+
+#### Current Assets
+
+- Cash in hand
+- Cash at bank
+- Cash equivalents
+- Short-term investments
+- Trade receivables
+- Other receivables
+- Raw material inventory
+- Work-in-progress inventory
+- Finished goods inventory
+- Other inventory
+- Advances
+- Prepayments
+- Current tax assets
+- Other current assets
+
+#### Non-Current Assets
+
+- Gross property, plant and equipment
+- Accumulated depreciation
+- Net property, plant and equipment
+- Capital work-in-progress
+- Right-of-use assets
+- Intangible assets
+- Goodwill
+- Long-term investments
+- Investment property
+- Deferred tax assets
+- Other non-current assets
+
+#### Current Liabilities
+
+- Trade payables
+- Operating accruals
+- CAPEX payables
+- Short-term borrowings
+- Current portion of long-term debt
+- Current lease liabilities
+- Interest payable
+- Tax payable
+- Contract liabilities
+- Dividend payable
+- Other current liabilities
+
+#### Non-Current Liabilities
+
+- Long-term bank borrowings
+- Bonds and debentures
+- Non-current lease liabilities
+- Deferred tax liabilities
+- Long-term provisions
+- Other non-current liabilities
+
+#### Equity
+
+- Ordinary share capital
+- Preference share capital
+- Share premium
+- Retained earnings
+- General reserve
+- Revaluation reserve
+- Other reserves
+- Treasury shares
+- Equity attributable to owners of the parent
+- Non-controlling interests
+
+Automatically calculate:
+
+- Total current assets
+- Total non-current assets
+- Total assets
+- Total current liabilities
+- Total non-current liabilities
+- Total liabilities
+- Total interest-bearing debt
+- Net debt
+- Total equity
+- Net working capital
+- Net tangible assets
+- Invested capital
+- Capital employed
+
+Provide a configurable accounting treatment for lease liabilities in debt-based metrics and disclose the selected convention.
+
+Validate the accounting equation:
+
+Total Assets = Total Liabilities + Total Equity
+
+Display reconciliation errors without silently changing user-entered figures.
+
+### 7.3 Cash Flow Statement Input Fields
+
+#### Operating Activities
+
+- Cash received from customers
+- Cash paid to suppliers
+- Cash paid to employees
+- Other operating cash receipts
+- Other operating cash payments
+- Income tax paid
+- Interest paid
+- Interest received
+- Net cash flow from operating activities
+
+#### Investing Activities
+
+- Cash purchases of PPE
+- Cash purchases of intangible assets
+- Proceeds from disposal of PPE
+- Investment purchases
+- Investment disposal proceeds
+- Dividend received
+- Other investing cash flows
+- Net cash flow from investing activities
+
+#### Financing Activities
+
+- New borrowings
+- Repayment of borrowings
+- Lease principal repayments
+- Proceeds from share issuance
+- Share repurchases
+- Dividend payments
+- Other financing cash flows
+- Net cash flow from financing activities
+
+Additional fields:
+
+- Opening cash and cash equivalents
+- Closing cash and cash equivalents
+- Exchange rate effect on cash
+- Other cash reconciliation adjustments
+
+Allow users to enter either reported cash flow subtotals or detailed components.
+
+Avoid counting both the subtotal and its components.
+
+Automatically calculate:
+
+- Free cash flow
+- Operating cash flow growth
+- Cash flow conversion
+- Cash flow adequacy
+- Cash flow coverage
+- Cash flow return on assets
+- Free cash flow margin
+
+Clearly distinguish cash CAPEX from non-cash asset acquisitions and CAPEX payables.
+
+### 7.4 Share Market and Dividend Data
+
+Include:
+
+- Current market price per share
+- Historical year-end market price
+- Market price observation date
+- Opening share price
+- Closing share price
+- 52-week high
+- 52-week low
+- Face value per share
+- Ordinary shares outstanding
+- Weighted-average ordinary shares
+- Diluted weighted-average shares
+- Cash dividend percentage on face value
+- Cash dividend per share
+- Total cash dividend declared
+- Total cash dividend paid
+- Stock dividend percentage
+- Rights share issuance
+- Share splits
+- Bonus share issuance
+- Share repurchases
+
+Automatically calculate market capitalization, adjusted historical EPS, DPS and other applicable metrics.
+
+For Bangladesh-listed companies, distinguish cash dividend percentage on face value from dividend yield based on market price.
+
+For example, a 20% cash dividend on a BDT 10 face value equals BDT 2 dividend per share, not 20% of the market price.
+
+Apply appropriate retrospective EPS adjustments for bonus issues and share splits where required.
+
+### 7.5 Macroeconomic and Valuation Inputs
+
+Include:
+
+- Risk-free rate
+- Risk-free rate source and date
+- Expected market return
+- Equity risk premium
+- Company beta
+- Corporate tax rate
+- Cost of debt
+- Market value of equity
+- Market value of debt, if available
+- Long-term GDP growth assumption
+- Inflation assumption
+- Revenue growth assumptions
+- Operating margin assumptions
+- CAPEX assumptions
+- Working capital assumptions
+- Terminal growth rate
+- Forecast period
+- Required margin of safety
+
+Support manual entry and documented proxy assumptions.
+
+### 7.6 Supplementary Model Inputs
+
+Include:
+
+- Beginning and ending balances
+- Prior-year financial information
+- Income from continuing operations
+- Funds from operations for the Ohlson model
+- Gross national product price-level index for the original Ohlson specification
+- Prior-year and current-year net income
+- Equity issuance information
+- Historical market index prices
+- Historical company share prices
+- Historical dividends and corporate actions
+- Number of days in the reporting period
+
+Maintain a data dependency map identifying which raw inputs are required for every financial model.
+
+---
+
+## 8. Financial Ratio Calculation Engine
+
+Develop a centralized, reusable and independently tested financial calculation engine.
+
+Every ratio must display:
+
+1. Ratio name
+2. Category
+3. Short definition
+4. Purpose
+5. Mathematical formula
+6. Required raw data
+7. Intermediate calculations
+8. Actual numerical substitution
+9. Calculated result
+10. Investor-oriented interpretation
+11. Historical trend
+12. Peer comparison, where available
+13. Important limitations
+14. Related financial indicators
+15. Missing data warnings
+
+### 8.1 Market Valuation Ratios
+
+Implement:
+
+- P/E Ratio = Market Price per Share / EPS
+- Forward P/E = Market Price / Forecast EPS
+- PEG Ratio = P/E / Expected EPS Growth Rate in percentage points
+- P/B Ratio = Market Price / Book Value per Share
+- P/S Ratio = Market Capitalization / Revenue
+- P/CF Ratio = Market Capitalization / Operating Cash Flow
+- P/FCF Ratio = Market Capitalization / Free Cash Flow
+- EV/EBITDA
+- EV/EBIT
+- EV/Sales
+- Earnings Yield = EPS / Market Price
+- Free Cash Flow Yield = Free Cash Flow / Market Capitalization
+
+Calculate enterprise value using market capitalization, interest-bearing debt, preference equity, non-controlling interests and cash adjustments where applicable.
+
+Maintain consistency between enterprise value and the earnings measure being used.
+
+### 8.2 Profitability Ratios
+
+Implement:
+
+- Gross Profit Margin
+- EBITDA Margin
+- Operating Profit Margin
+- Net Profit Margin
+- Return on Assets (ROA)
+- Return on Equity (ROE)
+- Return on Capital Employed (ROCE)
+- Return on Invested Capital (ROIC)
+- Cash Return on Assets
+- Return on Tangible Equity, where applicable
+- ROIC minus WACC spread
+
+Use average opening and closing balances where appropriate.
+
+Match profit attributable to ordinary shareholders with the corresponding equity base.
+
+Clearly disclose when ending balances are used because opening balances are unavailable.
+
+### 8.3 Liquidity Ratios
+
+Implement:
+
+- Current Ratio
+- Quick Ratio
+- Cash Ratio
+- Net Working Capital
+- Operating Cash Flow to Current Liabilities
+- Defensive Interval Ratio
+
+### 8.4 Solvency and Financial Leverage Ratios
+
+Implement:
+
+- Interest-Bearing Debt to Equity
+- Total Liabilities to Equity
+- Debt to Assets
+- Equity Ratio
+- Equity Multiplier
+- Interest Coverage Ratio
+- Net Debt to EBITDA
+- Debt Service Coverage Ratio
+- Operating Cash Flow to Total Debt
+- Long-Term Debt to Capital
+
+For DSCR, use a clearly defined cash flow available for debt service and scheduled principal and interest payments.
+
+Do not confuse total liabilities with interest-bearing debt.
+
+### 8.5 Efficiency and Working Capital Ratios
+
+Implement:
+
+- Inventory Turnover
+- Days Inventory Outstanding (DIO)
+- Receivables Turnover
+- Days Sales Outstanding (DSO)
+- Payables Turnover
+- Days Payables Outstanding (DPO)
+- Cash Conversion Cycle (CCC)
+- Operating Cycle
+- Total Asset Turnover
+- Fixed Asset Turnover
+- Working Capital Turnover
+
+Use average balances where appropriate.
+
+For payables turnover and DPO, use credit purchases where available. If COGS is used as a proxy, disclose this limitation.
+
+### 8.6 Cash Flow and Earnings Quality Ratios
+
+Implement:
+
+- Operating Cash Flow to Net Income
+- Operating Cash Flow Margin
+- Free Cash Flow Margin
+- Free Cash Flow to Net Income
+- CAPEX Coverage Ratio
+- Cash Dividend Coverage
+- Total Accruals
+- Accruals to Average Assets
+- Cash Flow Return on Invested Capital, using a documented definition
+
+### 8.7 Dividend Ratios
+
+Implement:
+
+- Dividend per Share
+- Dividend Yield
+- Dividend Payout Ratio
+- Dividend Coverage Ratio
+- Retention Ratio
+- Dividend Growth Rate
+- Sustainable Growth Rate
+- Free Cash Flow Dividend Payout Ratio
+
+Distinguish declared dividends from actual cash dividends paid.
+
+Exclude stock dividends from cash dividend yield calculations.
+
+### 8.8 Growth Indicators
+
+Implement:
+
+- Revenue Growth Rate
+- Gross Profit Growth Rate
+- Operating Profit Growth Rate
+- Net Income Growth Rate
+- EPS Growth Rate
+- EBITDA Growth Rate
+- Operating Cash Flow Growth Rate
+- Free Cash Flow Growth Rate
+- Dividend Growth Rate
+- Total Assets Growth Rate
+- Equity Growth Rate
+- Book Value per Share Growth Rate
+- Revenue CAGR
+- Net Income CAGR
+- EPS CAGR
+- Dividend CAGR
+- Operating Cash Flow CAGR
+- Free Cash Flow CAGR
+
+Support one-year, three-year, five-year and custom-period growth analysis.
+
+Use CAGR = (Ending Value / Beginning Value)^(1/n) − 1.
+
+Validate beginning and ending values and the number of elapsed years.
+
+Do not produce misleading conventional CAGR results when the beginning value is zero or when negative values make the standard calculation economically inappropriate.
+
+### 8.9 Per-Share Indicators
+
+Implement:
+
+- Basic EPS
+- Diluted EPS
+- Book Value per Share
+- Net Asset Value per Share
+- Tangible Book Value per Share
+- Operating Cash Flow per Share
+- Free Cash Flow per Share
+- Revenue per Share
+- Dividend per Share
+
+Clearly distinguish period-weighted shares from period-end shares outstanding.
+
+---
+
+## 9. Advanced Financial Models
+
+Develop each model as a separate interactive analysis module.
+
+Each model must contain:
+
+- Definition
+- Purpose
+- Original methodology
+- Applicable company types
+- Required raw inputs
+- Intermediate component calculations
+- Formula breakdown
+- Numerical substitutions
+- Final score
+- Interpretation
+- Historical trend
+- Model limitations
+- Methodology references
+- Investor implications
+
+Do not substitute arbitrary simplified formulas for established financial models without clearly identifying them as alternative versions.
+
+### 9.1 Piotroski F-Score
+
+Calculate all nine binary signals.
+
+Profitability:
+
+- Positive ROA
+- Positive operating cash flow
+- Improvement in ROA
+- Operating cash flow greater than net income
+
+Leverage, liquidity and financing:
+
+- Reduction in long-term leverage
+- Improvement in current ratio
+- No new equity issuance
+
+Operating efficiency:
+
+- Improvement in gross margin
+- Improvement in asset turnover
+
+Calculate the total score from 0 to 9.
+
+Display every signal separately with:
+
+- Current-year value
+- Prior-year value
+- Comparison
+- Pass or fail
+- Score contribution
+- Explanation
+
+Interpretative ranges:
+
+- 0–2: Weak financial signals
+- 3–6: Mixed financial signals
+- 7–9: Strong financial signals
+
+Disclose the model's original research context and limitations.
+
+Do not assign a zero to missing data. Display incomplete scores separately.
+
+### 9.2 Altman Z-Score
+
+Support multiple documented model variants.
+
+For the original publicly traded manufacturing company model:
+
+Z = 1.2X1 + 1.4X2 + 3.3X3 + 0.6X4 + 1.0X5
+
+Where:
+
+- X1 = Working Capital / Total Assets
+- X2 = Retained Earnings / Total Assets
+- X3 = EBIT / Total Assets
+- X4 = Market Value of Equity / Book Value of Total Liabilities
+- X5 = Revenue / Total Assets
+
+Traditional interpretation:
+
+- Above 2.99: Safe zone
+- 1.81–2.99: Grey zone
+- Below 1.81: Distress zone
+
+Also implement documented private manufacturing and non-manufacturing variants with their own coefficients, equity definitions and thresholds.
+
+Do not apply the original manufacturing thresholds to alternative models.
+
+Display each component's weighted contribution.
+
+Do not use the standard model for banks and insurance companies without a clearly justified methodology.
+
+### 9.3 Beneish M-Score
+
+Implement the original eight-variable model.
+
+M = −4.84 + 0.920 DSRI + 0.528 GMI + 0.404 AQI + 0.892 SGI + 0.115 DEPI − 0.172 SGAI + 4.679 TATA − 0.327 LVGI
+
+Calculate:
+
+- Days Sales in Receivables Index (DSRI)
+- Gross Margin Index (GMI)
+- Asset Quality Index (AQI)
+- Sales Growth Index (SGI)
+- Depreciation Index (DEPI)
+- Sales, General and Administrative Expenses Index (SGAI)
+- Total Accruals to Total Assets (TATA)
+- Leverage Index (LVGI)
+
+Use current-year and prior-year raw financial data.
+
+Use the commonly applied −2.22 screening threshold, with an explanation of its research context and limitations.
+
+Display each component's contribution to the final score.
+
+Clearly state that an elevated score indicates a potential earnings manipulation warning signal, not proof of fraud.
+
+### 9.4 Sloan Accrual Ratio
+
+Implement a documented cash-flow-based accrual measure:
+
+Sloan Accrual Ratio = (Net Income − Operating Cash Flow) / Average Total Assets
+
+Also support a separately labelled balance-sheet-based accrual calculation using a documented methodology.
+
+Display:
+
+- Net income
+- Operating cash flow
+- Total accruals
+- Average total assets
+- Accrual ratio
+- Historical trend
+- Earnings quality interpretation
+
+Explain how accounting profits can increase while cash generation deteriorates.
+
+Avoid presenting a single accrual threshold as universally valid across all industries.
+
+### 9.5 Ohlson O-Score
+
+Implement the original one-year financial distress specification.
+
+O = −1.32 − 0.407 SIZE + 6.03 TLTA − 1.43 WCTA + 0.0757 CLCA − 1.72 OENEG − 2.37 NITA − 1.83 FUTL + 0.285 INTWO − 0.521 CHIN
+
+Calculate:
+
+- SIZE: Natural logarithm of total assets adjusted using the original model's price-level convention
+- TLTA: Total liabilities / Total assets
+- WCTA: Working capital / Total assets
+- CLCA: Current liabilities / Current assets
+- OENEG: Indicator for liabilities exceeding assets
+- NITA: Net income / Total assets
+- FUTL: Funds from operations / Total liabilities
+- INTWO: Indicator for negative net income in both the current and prior year
+- CHIN: Change in net income divided by the sum of the absolute current and prior-year net income
+
+Convert the score using:
+
+P = 1 / (1 + exp(−O))
+
+Explain that this is the original model's estimated probability, not a locally calibrated bankruptcy forecast.
+
+Do not silently substitute BDT asset values or a Bangladesh inflation index into the original SIZE variable without documenting the resulting adaptation.
+
+If required original inputs are unavailable, show the model as incomplete or clearly label an adapted experimental version.
+
+### 9.6 DuPont Analysis
+
+Implement both three-step and five-step DuPont models.
+
+Three-step model:
+
+ROE = Net Profit Margin × Total Asset Turnover × Equity Multiplier
+
+Five-step model:
+
+ROE = Tax Burden × Interest Burden × EBIT Margin × Asset Turnover × Equity Multiplier
+
+Display:
+
+- Profitability contribution
+- Asset utilization contribution
+- Financial leverage contribution
+- Tax burden
+- Interest burden
+- Historical change in ROE
+- Major drivers of ROE improvement or deterioration
+
+Create an interactive DuPont tree diagram.
+
+Ensure the components reconcile to the selected ROE definition using consistent income, assets and equity.
+
+### 9.7 Dividend Growth Model
+
+Implement:
+
+- Gordon Growth Model
+- Two-stage Dividend Discount Model
+- Multi-stage Dividend Discount Model
+
+Gordon Growth Model:
+
+Intrinsic Value = D1 / (Ke − g)
+
+D1 = D0 × (1 + g)
+
+Where:
+
+- D0 = Latest annual dividend per share
+- D1 = Expected next annual dividend per share
+- Ke = Cost of equity
+- g = Sustainable dividend growth assumption
+
+Validate that Ke exceeds g.
+
+Display:
+
+- Current market price
+- Estimated intrinsic value
+- Potential upside or downside
+- Margin of safety
+- Dividend sustainability
+- Sensitivity to dividend growth and cost of equity
+
+Flag companies without a reliable dividend history as potentially unsuitable for this model.
+
+### 9.8 Discounted Cash Flow (DCF)
+
+Implement:
+
+- FCFF-based DCF
+- FCFE-based DCF
+- Five-year forecast
+- Ten-year forecast
+- Custom forecast period
+- Perpetuity growth terminal value
+- Exit multiple terminal value
+
+Calculate:
+
+FCFF = EBIT × (1 − Tax Rate) + Depreciation and Amortization − CAPEX − Increase in Operating Net Working Capital
+
+FCFE = Net Income + Depreciation and Amortization − CAPEX − Increase in Operating Net Working Capital + Net Borrowing
+
+WACC = Equity Weight × Cost of Equity + Debt Weight × Pre-Tax Cost of Debt × (1 − Tax Rate)
+
+Terminal Value = Final Forecast Cash Flow × (1 + g) / (Discount Rate − g)
+
+Discount FCFF using WACC.
+
+Discount FCFE using cost of equity.
+
+For FCFF valuation, reconcile enterprise value to ordinary equity value using appropriate debt, cash, non-operating assets, preference equity and non-controlling interest adjustments.
+
+Do not subtract debt again from an FCFE-derived equity value.
+
+Create an interactive forecast model with:
+
+- Revenue projections
+- Operating margin
+- Tax assumptions
+- Depreciation
+- CAPEX
+- Operating working capital
+- FCFF
+- FCFE
+- Discount factors
+- Present values
+- Terminal value
+- Enterprise value
+- Equity value
+- Intrinsic value per share
+
+Support:
+
+- Bear case
+- Base case
+- Bull case
+
+Create sensitivity tables for:
+
+- WACC versus terminal growth
+- Revenue growth versus operating margin
+- Cost of equity versus terminal growth
+
+Validate all economically invalid assumptions.
+
+Display the percentage of total valuation derived from terminal value and warn when valuation is highly sensitive to terminal assumptions.
+
+### 9.9 Capital Asset Pricing Model (CAPM)
+
+Calculate:
+
+Cost of Equity = Risk-Free Rate + Beta × Equity Risk Premium
+
+Equity Risk Premium = Expected Market Return − Risk-Free Rate
+
+Allow users to:
+
+- Enter beta manually.
+- Calculate beta from historical stock and benchmark returns.
+- Select an appropriate Bangladesh market benchmark, such as DSEX where suitable.
+- Choose weekly or monthly return frequency.
+- Select historical estimation periods.
+- Enter risk-free rates.
+- Enter expected market returns.
+
+Calculate beta as:
+
+Beta = Covariance of Stock and Market Returns / Variance of Market Returns
+
+Adjust historical prices for relevant corporate actions and dividends where data permits.
+
+Flag stale prices, illiquidity, insufficient observations and unreliable beta estimates.
+
+### 9.10 Additional Valuation and Financial Models
+
+Also implement:
+
+- Graham Number
+- Residual Income Valuation
+- Economic Value Added (EVA)
+- Sustainable Growth Model
+- Relative Valuation using peer P/E
+- Relative Valuation using peer P/B
+- Relative Valuation using peer EV/EBITDA
+- Reverse DCF
+- Implied Growth Rate Analysis
+
+For the Graham Number:
+
+Graham Number = Square Root of (22.5 × EPS × Book Value per Share)
+
+Explain its assumptions and limitations.
+
+For EVA:
+
+EVA = NOPAT − (Invested Capital × WACC)
+
+For sustainable growth:
+
+Use a clearly documented ROE and retention-based convention.
+
+Do not average fundamentally incompatible valuation methods without explaining the weighting methodology.
+
+---
+
+## 10. Sector-Specific Analysis Engine
+
+Do not apply the same financial metrics and scoring thresholds to every industry.
+
+Create sector-specific analysis profiles.
+
+### Manufacturing and General Corporates
+
+Prioritize:
+
+- Gross margin
+- Operating margin
+- Inventory turnover
+- Cash conversion cycle
+- ROIC
+- Interest coverage
+- Free cash flow
+- Financial distress models
+
+### Banks
+
+Provide dedicated raw input fields for:
+
+- Interest income
+- Interest expense
+- Average interest-earning assets
+- Net interest income
+- Gross loans
+- Non-performing loans
+- Loan loss provisions
+- Customer deposits
+- Regulatory capital
+- Risk-weighted assets
+- Operating expenses
+- Operating income
+
+Calculate:
+
+- Net Interest Margin
+- Non-Performing Loan Ratio
+- Provision Coverage Ratio
+- Cost-to-Income Ratio
+- Loan-to-Deposit Ratio
+- Capital Adequacy Ratio
+- ROA
+- ROE
+- P/B Ratio
+
+### Non-Bank Financial Institutions
+
+Provide relevant:
+
+- Funding cost analysis
+- Asset quality ratios
+- Capital adequacy
+- Liquidity analysis
+- Financing portfolio performance
+
+### Insurance Companies
+
+Support separate life and non-life insurance profiles.
+
+Include relevant indicators such as:
+
+- Claims ratio
+- Expense ratio
+- Combined ratio for applicable non-life insurers
+- Solvency indicators
+- Premium growth
+- Investment income
+- Insurance service result where available
+
+Clearly mark inapplicable financial ratios and models as N/A.
+
+Use Bangladesh-specific regulatory thresholds only when verified against the relevant regulator's published requirements and effective date.
+
+---
+
+## 11. Financial Metric Interconnection Engine
+
+Develop a rule-based financial intelligence engine that connects financial indicators rather than interpreting them independently.
+
+This is a core feature of the platform.
+
+### Example 1: Profit Growth vs Cash Flow
+
+If net profit increases but operating cash flow declines:
+
+- Examine receivables growth.
+- Examine inventory growth.
+- Examine operating accruals.
+- Evaluate cash conversion.
+- Identify possible earnings quality deterioration.
+- Explain what additional information is required.
+
+### Example 2: ROE Improvement Driven by Debt
+
+If ROE increases while ROA remains unchanged or declines and leverage increases:
+
+- Identify financial leverage as a possible driver.
+- Examine interest coverage.
+- Examine debt repayment capacity.
+- Explain the risk-return trade-off.
+
+### Example 3: Improving Current Ratio but Weak Liquidity
+
+If the current ratio improves while the cash ratio declines:
+
+- Examine inventory accumulation.
+- Examine receivables collection.
+- Examine the quick ratio.
+- Examine the cash conversion cycle.
+- Identify potential deterioration in liquidity quality.
+
+### Example 4: Low P/E and Potential Value Trap
+
+If P/E is low but:
+
+- EPS growth is negative,
+- Operating cash flow is declining,
+- Debt is increasing, or
+- Financial distress indicators deteriorate,
+
+Explain why the company may appear cheap without necessarily being undervalued.
+
+### Example 5: Dividend Sustainability
+
+If dividend yield is high but free cash flow is insufficient:
+
+- Examine dividend payout.
+- Examine cash reserves.
+- Examine new borrowing.
+- Examine dividend history.
+- Identify possible dividend sustainability risks.
+
+### Example 6: Revenue Growth and Receivables
+
+If receivables grow significantly faster than revenue:
+
+- Examine DSO.
+- Examine operating cash flow.
+- Examine bad debt provisions.
+- Examine Beneish DSRI.
+- Explain potential collection and revenue quality risks.
+
+### Example 7: Growth vs Value Creation
+
+If revenue and earnings grow but ROIC is below WACC:
+
+- Explain that growth may not create economic value.
+- Examine invested capital growth.
+- Examine capital expenditure.
+- Examine operating margins.
+- Examine EVA.
+
+### Example 8: Profit Margin vs Asset Turnover
+
+If net profit margin improves but asset turnover deteriorates:
+
+- Analyze DuPont components.
+- Determine whether profitability gains are offset by inefficient asset utilization.
+
+### Example 9: Debt Reduction vs Liquidity
+
+If debt declines while cash reserves and operating cash flow deteriorate:
+
+- Examine the source of debt repayment.
+- Evaluate short-term liquidity pressure.
+- Distinguish improved solvency from weakened liquidity.
+
+Implement at least 30 documented financial interconnection rules.
+
+Each rule must provide:
+
+- Triggering indicators
+- Actual observed values
+- Potential underlying business reasons
+- Investor implications
+- Counterarguments or alternative explanations
+- Additional information required
+- Severity
+- Confidence based on available evidence
+
+Do not present a correlation or warning signal as a confirmed causal conclusion.
+
+---
+
+## 12. Financial Red Flag Detection
+
+Create an automated financial risk detection module.
+
+Detect potential warning signals including:
+
+- Declining revenue
+- Declining operating margins
+- Persistent negative operating cash flow
+- Profit growth without corresponding cash flow growth
+- Excessive receivables growth
+- Excessive inventory growth
+- Increasing debt
+- Weakening interest coverage
+- Negative working capital
+- Negative equity
+- Persistent negative free cash flow
+- Increasing accruals
+- High dividend payout without cash coverage
+- Frequent equity dilution
+- Increasing related-party balances, where data is provided
+- Significant exceptional income
+- High dependence on non-operating income
+- Deteriorating asset turnover
+- Financial distress model warnings
+- Earnings manipulation model warnings
+- ROIC below WACC
+- Unreconciled financial statements
+- Stale market prices
+- Missing or outdated financial reports
+
+Classify warnings as:
+
+- Informational
+- Low
+- Moderate
+- High
+- Critical
+
+Allow users to inspect the exact data and rule behind every warning.
+
+Distinguish financial risks from data-quality problems.
+
+Do not classify a company as fraudulent based solely on quantitative screening models.
+
+---
+
+## 13. Financial Health Scorecard
+
+Develop a transparent, customizable composite score out of 100.
+
+Suggested default weights for general non-financial companies:
+
+| Category | Weight |
+|---|---:|
+| Profitability | 20 |
+| Liquidity | 10 |
+| Solvency | 15 |
+| Earnings Quality | 15 |
+| Growth | 15 |
+| Operating Efficiency | 10 |
+| Dividend Sustainability | 5 |
+| Valuation | 10 |
+| Total | 100 |
+
+Provide:
+
+- Category scores
+- Overall score
+- Individual metric contributions
+- Scoring methodology
+- Weight customization
+- Sector-specific scoring profiles
+- Data completeness percentage
+- Data confidence indicator
+
+Use documented scoring bands or relevant peer percentiles.
+
+Prevent double counting of strongly correlated metrics.
+
+Do not automatically treat missing data as poor performance or a zero score.
+
+Clearly disclose any weight redistribution and suppress the overall score when insufficient data exists.
+
+Explain that the composite score is a platform-specific analytical framework, not a validated credit rating or guaranteed investment recommendation.
+
+---
+
+## 14. Investment Intelligence Dashboard
+
+For every selected company, display:
+
+- Company profile
+- Latest available share price
+- Price observation date
+- Market capitalization
+- EPS
+- NAV per share
+- P/E
+- P/B
+- PEG
+- ROE
+- ROIC
+- WACC
+- Dividend yield
+- Current ratio
+- Debt-to-equity
+- Interest coverage
+- Operating cash flow
+- Free cash flow
+- Piotroski F-Score
+- Altman Z-Score
+- Beneish M-Score
+- Sloan Accrual Ratio
+- Ohlson O-Score
+- Estimated intrinsic value
+- Margin of safety
+- Financial health score
+- Data completeness
+
+Include:
+
+- Historical trend charts
+- Profit versus cash flow chart
+- Revenue and EPS growth chart
+- Debt and equity composition
+- DuPont analysis tree
+- Cash conversion cycle
+- Financial risk summary
+- Valuation range
+- Key strengths
+- Key weaknesses
+- Outstanding research questions
+
+Provide a drill-down option for every metric.
+
+---
+
+## 15. Formula Transparency and Financial Learning Centre
+
+Every calculated result must have a “How was this calculated?” option.
+
+For example:
+
+### Return on Equity
+
+Definition:
+
+Measures the return generated on shareholders' equity.
+
+Formula:
+
+ROE = Net Income Attributable to Ordinary Shareholders / Average Ordinary Shareholders' Equity × 100
+
+Raw inputs:
+
+- Net income: BDT 20 million
+- Opening equity: BDT 90 million
+- Closing equity: BDT 110 million
+
+Calculation:
+
+Average equity = (90 + 110) / 2 = BDT 100 million
+
+ROE = 20 / 100 × 100 = 20%
+
+Interpretation:
+
+The company generated BDT 20 of annual accounting profit for every BDT 100 of average ordinary shareholders' equity.
+
+Related indicators:
+
+- ROA
+- Net profit margin
+- Asset turnover
+- Equity multiplier
+- Debt-to-equity
+- Operating cash flow to net income
+
+Limitation:
+
+A high ROE may result from strong profitability, efficient asset utilization, increased leverage or an unusually small equity base.
+
+Apply this explanation structure to every financial ratio and model.
+
+Provide both English and Bangla explanations.
+
+---
+
+## 16. Historical Financial Analysis
+
+Allow users to compare multiple financial years.
+
+Include:
+
+- Horizontal analysis
+- Vertical analysis
+- Common-size income statement
+- Common-size balance sheet
+- Year-over-year growth
+- CAGR
+- Trend analysis
+- Financial ratio trends
+- Earnings quality trends
+- Financial distress trends
+- Dividend trends
+- Historical valuation multiples
+
+Provide interactive charts with selectable time periods.
+
+Support annual and quarterly financial statements.
+
+Support TTM calculations only where sufficient comparable quarterly data exists.
+
+Do not mix annual, quarterly and TTM values without normalization and clear labelling.
+
+Allow users to identify restated financial statements and select the appropriate data version.
+
+---
+
+## 17. Peer Comparison
+
+Allow comparison of up to ten companies.
+
+Compare:
+
+- Revenue
+- Net income
+- EPS
+- P/E
+- P/B
+- PEG
+- ROE
+- ROA
+- ROIC
+- Profit margins
+- Debt-to-equity
+- Interest coverage
+- Cash conversion cycle
+- Free cash flow
+- Dividend yield
+- Growth rates
+- Financial model scores
+- Estimated valuation
+- Financial health score
+
+Display:
+
+- Side-by-side tables
+- Sector median
+- Sector average
+- Peer percentile
+- Best and worst observed values
+- Interactive charts
+
+Ensure comparisons use compatible reporting periods, accounting scope, currency and sector methodologies.
+
+Avoid misleading rankings when metrics are unavailable or economically incomparable.
+
+---
+
+## 18. Stock Screener
+
+Create an advanced stock screener with customizable filters.
+
+Example screening conditions:
+
+- Positive EPS
+- P/E below a user-defined threshold
+- P/B below a user-defined threshold
+- ROE above a user-defined threshold
+- Positive operating cash flow
+- Positive free cash flow
+- ROIC greater than WACC
+- Piotroski F-Score of at least 7
+- Dividend yield above a user-defined threshold
+- Debt-to-equity below a user-defined threshold
+- Positive five-year EPS CAGR
+- Estimated margin of safety above a user-defined threshold
+
+Allow users to:
+
+- Combine filters using AND and OR conditions.
+- Save screening strategies.
+- Sort results.
+- Export results.
+- Add companies to watchlists.
+
+Provide predefined editable screening templates:
+
+- Value Investing
+- Growth Investing
+- Dividend Investing
+- Quality Investing
+- Financial Strength
+- Cash Flow Quality
+- Low Leverage
+- Potential Value Trap Detection
+
+Treat screening results as research candidates, not automatic investment recommendations.
+
+---
+
+## 19. Interactive Scenario and Sensitivity Analysis
+
+Develop an interactive financial simulation laboratory.
+
+Allow users to change:
+
+- Revenue growth
+- Gross margin
+- Operating expenses
+- Interest rates
+- Tax rates
+- CAPEX
+- Inventory days
+- Receivable days
+- Payable days
+- Debt levels
+- Dividend payout
+- Cost of equity
+- WACC
+- Terminal growth
+
+Automatically recalculate affected metrics.
+
+Display:
+
+- Original result
+- Simulated result
+- Absolute change
+- Percentage change
+- Financial statement impact
+- Valuation impact
+- Risk implications
+
+Use sliders and editable input fields.
+
+Support:
+
+- Bear case
+- Base case
+- Bull case
+- Custom scenarios
+
+Ensure forecast income statements, balance sheets and cash flows remain internally consistent wherever integrated projections are used.
+
+---
+
+## 20. Automated Investment Research Report
+
+Generate a professional company research report containing:
+
+1. Executive summary
+2. Company profile
+3. Financial statement overview
+4. Profitability analysis
+5. Liquidity analysis
+6. Solvency analysis
+7. Efficiency analysis
+8. Growth analysis
+9. Earnings quality assessment
+10. Dividend sustainability
+11. Advanced financial model results
+12. Financial metric interconnection analysis
+13. Risk and red flags
+14. Intrinsic valuation
+15. Scenario and sensitivity analysis
+16. Peer comparison
+17. Investment strengths
+18. Investment weaknesses
+19. Data gaps and research questions
+20. Methodology and assumptions
+21. Investor disclaimer
+
+Provide a balanced overall assessment such as:
+
+- Strong observed fundamentals
+- Moderate observed fundamentals
+- Weak observed fundamentals
+- Potential undervaluation under stated assumptions
+- Potential overvaluation under stated assumptions
+- High financial risk
+- Insufficient information for reliable assessment
+
+Export the report in PDF, Excel and printable formats.
+
+Include the report generation date, financial reporting period, market price date and data sources.
+
+---
+
+## 21. Data Management and Validation
+
+Implement:
+
+- Add
+- Edit
+- Delete
+- Save
+- Duplicate
+- Import
+- Export
+- Undo where practical
+- Reset with confirmation
+
+Create a downloadable Excel and CSV raw data input template.
+
+Support:
+
+- Multiple companies
+- Multiple reporting periods
+- Consolidated financial statements
+- Separate financial statements
+- Annual financial statements
+- Quarterly financial statements
+- Restated financial statements
+- Source references
+- Audit status
+- User notes
+- Data entry history
+
+### Mandatory Validation Rules
+
+- Prevent division by zero.
+- Distinguish missing values from actual zero values.
+- Prevent NaN and Infinity from appearing in results.
+- Validate financial statement reconciliation.
+- Validate cash flow reconciliation.
+- Validate share counts.
+- Validate percentage units.
+- Validate discount rates and terminal growth.
+- Validate reporting period compatibility.
+- Detect duplicate reporting periods.
+- Prevent inconsistent monetary units.
+- Flag negative equity.
+- Flag negative or zero earnings in valuation multiples.
+- Flag economically meaningless ratios.
+- Identify stale market data.
+- Identify incomplete model inputs.
+
+If required inputs are missing, show:
+
+“Insufficient data — the following inputs are required.”
+
+Do not silently replace missing values with zero.
+
+---
+
+## 22. Calculation Architecture
+
+Use a modular architecture separating:
+
+- Raw data
+- Normalized financial data
+- Derived financial statement values
+- Financial ratios
+- Financial models
+- Valuation calculations
+- Interpretation rules
+- Scoring rules
+- Presentation components
+
+Create dedicated modules such as:
+
+- financial-normalization.ts
+- financial-statements.ts
+- profitability.ts
+- liquidity.ts
+- solvency.ts
+- efficiency.ts
+- market-valuation.ts
+- growth.ts
+- dividend.ts
+- piotroski.ts
+- altman.ts
+- beneish.ts
+- sloan.ts
+- ohlson.ts
+- dupont.ts
+- capm.ts
+- dcf.ts
+- ddm.ts
+- financial-health.ts
+- interconnection-engine.ts
+- red-flag-engine.ts
+- sector-rules.ts
+
+Create a financial metric registry containing:
+
+- Unique metric ID
+- Metric name
+- Definition
+- Formula
+- Required fields
+- Calculation function
+- Unit
+- Applicability
+- Interpretation rules
+- Limitations
+- Methodology reference
+
+Ensure all dashboard pages use the same calculation engine.
+
+Do not duplicate calculation logic across UI components.
+
+Any change in raw financial data must automatically update all dependent calculations.
+
+---
+
+## 23. Database Architecture
+
+Create a normalized PostgreSQL database with appropriate relationships and indexes.
+
+Include tables for:
+
+- User profiles
+- Companies
+- Sectors
+- Reporting periods
+- Financial statement inputs
+- Market prices
+- Corporate actions
+- Dividend history
+- Valuation assumptions
+- Saved scenarios
+- Watchlists
+- Watchlist companies
+- Screening strategies
+- Data sources
+- Generated reports
+- Data revision history
+
+Implement:
+
+- Primary keys
+- Foreign keys
+- Unique constraints
+- Created and updated timestamps
+- User ownership
+- Row Level Security
+- Database migrations
+- Seed data
+
+Keep demonstration data clearly labelled.
+
+Store user data securely and prevent unauthorized access between accounts.
+
+---
+
+## 24. User Authentication and Security
+
+Implement:
+
+- User registration
+- Login
+- Logout
+- Password reset
+- Personal dashboards
+- Personal company records
+- Personal watchlists
+- Secure data persistence
+
+Also provide guest mode so that the core calculator can be used without creating an account.
+
+Apply:
+
+- Input sanitization
+- Server-side validation
+- Authorization checks
+- Secure environment variable handling
+- Appropriate rate limiting
+- Protection against SQL injection
+- Protection against cross-site scripting
+- Secure database policies
+
+Never expose database service-role keys or private API keys in client-side code.
+
+Do not require users to enter brokerage credentials.
+
+---
+
+## 25. Data Sources and Bangladesh-Specific Requirements
+
+Where legally permitted and technically reliable, support integration with:
+
+- Dhaka Stock Exchange
+- Chittagong Stock Exchange
+- Company annual reports
+- Company quarterly reports
+- Bangladesh Bank
+- Bangladesh Securities and Exchange Commission
+- Relevant regulatory publications
+- Licensed market data providers
+
+Implement a provider abstraction so data sources can be changed without rewriting the calculation engine.
+
+If automated integration is not available:
+
+- Enable manual input.
+- Enable CSV and Excel import.
+- Allow users to attach source references.
+- Display last updated dates.
+- Provide data refresh instructions.
+
+Do not bypass website access restrictions or invent unavailable API endpoints.
+
+Support financial year-ends other than December.
+
+Support cash dividends declared as a percentage of face value.
+
+Support bonus shares, rights issues, stock splits and other corporate actions.
+
+---
+
+## 26. Financial Methodology and Professional Standards
+
+Maintain a dedicated methodology page.
+
+Document:
+
+- Financial ratio definitions
+- Alternative calculation conventions
+- Accounting assumptions
+- Historical data requirements
+- Model coefficients
+- Model applicability
+- Interpretation thresholds
+- Sector limitations
+- Data quality requirements
+- Original research references
+
+Use authoritative references for:
+
+- Piotroski F-Score
+- Altman Z-Score
+- Beneish M-Score
+- Sloan accrual research
+- Ohlson O-Score
+- DuPont Analysis
+- CAPM
+- Discounted Cash Flow
+- Dividend Discount Models
+- Relevant financial reporting standards
+
+Verify formulas and references before implementation.
+
+Do not fabricate research citations.
+
+Where multiple accepted calculation conventions exist, disclose the selected convention and allow alternatives where useful.
+
+---
+
+## 27. Testing and Quality Assurance
+
+Create comprehensive automated tests for all financial ratios and models.
+
+Include test cases for:
+
+- Normal financial data
+- Missing values
+- Zero denominators
+- Negative earnings
+- Negative equity
+- Negative cash flow
+- Negative working capital
+- Extremely high leverage
+- Bonus share adjustments
+- Different monetary units
+- Incomplete historical data
+- Invalid terminal growth
+- Invalid discount rates
+- Sector-inapplicable models
+- Consolidated versus separate statements
+- Cash flow reconciliation
+- Data persistence
+- Import and export
+
+Create independent reference calculations for all nine primary financial models.
+
+Verify that:
+
+- Piotroski F-Score remains within 0–9.
+- DuPont components reconcile to ROE.
+- Altman components use the correct model variant.
+- Beneish coefficients and indices match the documented methodology.
+- Ohlson model inputs and logistic conversion are correct.
+- DCF discounting and terminal values are correct.
+- FCFF and FCFE are not confused.
+- CAPM percentage handling is correct.
+- Dividend yield uses market price rather than face value.
+- All dependent metrics update after raw data changes.
+
+Perform:
+
+- TypeScript type checking
+- ESLint checks
+- Unit testing
+- Integration testing
+- End-to-end testing
+- Production build testing
+- Responsive layout testing
+- Security review
+
+Do not claim tests passed unless they were actually executed successfully.
+
+---
+
+## 28. Demonstration Company Dataset
+
+Create at least five fictional companies across different sectors.
+
+Include five years of internally consistent financial data for each company.
+
+Design the dataset to demonstrate:
+
+- Strong profitable company
+- High-growth company
+- Highly leveraged company
+- Cash flow deterioration
+- Potential earnings quality warning signals
+- Financial distress
+- Dividend sustainability issues
+
+Include at least one sector-specific example, such as a fictional bank.
+
+Clearly label all fictional companies and financial data as demonstration data.
+
+Provide expected financial calculation results for verification.
+
+---
+
+## 29. GitHub Repository Structure
+
+Generate a clean repository structure containing:
+
+- app/
+- components/
+- lib/
+- lib/finance/
+- lib/validation/
+- lib/database/
+- lib/interpretation/
+- hooks/
+- types/
+- public/
+- tests/
+- supabase/migrations/
+- supabase/seed.sql
+- docs/
+- .github/workflows/
+- package.json
+- Dependency lockfile
+- tsconfig.json
+- next.config configuration
+- Tailwind configuration where required
+- .env.example
+- .gitignore
+- README.md
+- LICENSE
+- Vercel configuration where required
+
+Ensure all imports and file paths resolve correctly.
+
+Do not leave essential files incomplete.
+
+---
+
+## 30. Vercel Deployment Requirements
+
+The application must be deployable through GitHub and Vercel.
+
+Provide detailed instructions for:
+
+1. Installing Node.js.
+2. Creating a GitHub repository.
+3. Uploading the complete project files.
+4. Installing project dependencies.
+5. Running the application locally.
+6. Creating a Supabase project.
+7. Running database migrations.
+8. Configuring authentication.
+9. Configuring environment variables.
+10. Connecting GitHub to Vercel.
+11. Deploying the application.
+12. Testing the deployed application.
+13. Updating the application through GitHub commits.
+14. Troubleshooting common deployment errors.
+
+Include commands such as:
+
+`npm install`
+
+`npm run dev`
+
+`npm run lint`
+
+`npm run typecheck`
+
+`npm run test`
+
+`npm run build`
+
+Ensure these scripts are actually defined in package.json.
+
+Provide a complete `.env.example` file.
+
+Where possible, ensure guest mode works without Supabase credentials so the core application can be evaluated before database configuration.
+
+Clearly explain which features require Supabase.
+
+---
+
+## 31. Performance Requirements
+
+Optimize the application for:
+
+- Fast page loading
+- Efficient financial calculations
+- Lazy-loaded charts
+- Large historical datasets
+- Responsive data entry
+- Mobile usability
+- Efficient database queries
+- Minimal unnecessary network requests
+
+Financial calculations must update immediately or within a reasonable response time after valid inputs are entered.
+
+Do not send sensitive financial data to unnecessary external services.
+
+---
+
+## 32. Mandatory Deliverables
+
+Deliver the following:
+
+1. Complete working source code.
+2. Downloadable ZIP containing the entire project.
+3. GitHub-ready repository structure.
+4. Vercel-compatible application.
+5. Supabase database schema.
+6. Database migration files.
+7. Demonstration company database.
+8. Raw financial data input templates in Excel and CSV.
+9. Financial formula documentation.
+10. Financial model methodology documentation.
+11. Automated test suite.
+12. Test execution report.
+13. User manual.
+14. Developer documentation.
+15. Step-by-step GitHub deployment guide.
+16. Step-by-step Vercel deployment guide.
+17. Environment variable setup guide.
+18. Known limitations and unresolved issues report.
+
+The source code must be provided as actual downloadable project files where the development environment supports file creation.
+
+Do not merely paste isolated code snippets and claim that the complete website has been developed.
+
+---
+
+## 33. Development Execution Strategy
+
+Execute the project in the following order:
+
+### Phase 1: Architecture and Financial Methodology
+
+Finalize:
+
+- Database schema
+- Raw data dictionary
+- Financial formula registry
+- Financial model dependencies
+- Sector-specific rules
+
+### Phase 2: Core Application
+
+Develop:
+
+- Navigation
+- Company management
+- Financial data entry
+- Financial statements
+- Data persistence
+- Guest mode
+
+### Phase 3: Financial Calculation Engine
+
+Implement:
+
+- All financial ratios
+- All advanced financial models
+- Formula explanations
+- Financial validation
+
+### Phase 4: Financial Intelligence
+
+Implement:
+
+- Financial interconnection engine
+- Red flag detection
+- Financial health scoring
+- Automated interpretation
+
+### Phase 5: Valuation and Investor Tools
+
+Implement:
+
+- DCF
+- DDM
+- CAPM
+- Peer comparison
+- Stock screener
+- Watchlists
+- Sensitivity analysis
+
+### Phase 6: Reports and Data Portability
+
+Implement:
+
+- PDF reports
+- Excel exports
+- CSV imports
+- Financial learning centre
+
+### Phase 7: Testing and Deployment
+
+Execute:
+
+- Financial accuracy testing
+- Functional testing
+- Production build
+- Security review
+- Deployment preparation
+
+Maintain a requirements traceability matrix showing every requested feature and its implementation status.
+
+If the full scope cannot be completed in a single development session, deliver a functional version, preserve the project structure and clearly identify the remaining implementation work.
+
+Never represent an incomplete feature as completed.
+
+---
+
+## 34. Final Acceptance Criteria
+
+The application will be considered complete only when:
+
+- Users can add and select companies.
+- Users can enter raw financial statement data.
+- Historical financial data can be stored and edited.
+- Financial statements reconcile or display validation warnings.
+- All applicable ratios calculate automatically.
+- All nine primary financial models calculate correctly.
+- Every result includes formula transparency.
+- Financial indicators are interconnected through automated interpretation.
+- Valuation assumptions can be changed interactively.
+- Scenario analysis works.
+- Sector-specific rules are applied.
+- Peer comparison works.
+- Stock screening works.
+- Reports can be exported.
+- User data persists after page refresh.
+- Guest mode works as documented.
+- The application is responsive.
+- The production build succeeds.
+- The project can be uploaded to GitHub.
+- The project can be deployed to Vercel after documented configuration.
+
+---
+
+## 35. Financial and Legal Disclaimer
+
+Display a clear disclaimer throughout the platform.
+
+The platform is intended for educational, informational and financial research purposes.
+
+Financial model outputs are estimates based on historical data, user-provided information and assumptions.
+
+Historical performance does not guarantee future results.
+
+The platform does not provide guaranteed investment returns or personalized regulated investment advice.
+
+Users are responsible for independently verifying financial information and making their own investment decisions.
+
+---
+
+## 36. Final Instruction
+
+Begin the actual development of EquityLens Bangladesh.
+
+Make reasonable technical decisions without repeatedly requesting clarification for minor implementation details.
+
+Prioritize financial accuracy, calculation transparency, data integrity, professional interpretation and practical usability.
+
+Do not sacrifice financial accuracy for visual attractiveness.
+
+Do not remove requested financial models merely to simplify development.
+
+Do not use fabricated financial data for real listed companies.
+
+Do not claim that GitHub or Vercel deployment has been completed unless deployment has actually occurred and the live URL has been verified.
+
+At the end of development, provide the complete downloadable project files, implementation status, actual test results, known limitations and detailed deployment instructions.
+
+The ultimate objective is to create a professional Bangladesh-focused fundamental analysis platform that helps investors understand not only what the financial numbers are, but also why they change, how they interact and what risks or opportunities they may indicate.
